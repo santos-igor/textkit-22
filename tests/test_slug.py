@@ -13,3 +13,7 @@ class SlugTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_slugify_lowercases_words():
+    assert slugify("Hello World") == "hello-world"
